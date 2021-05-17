@@ -6,7 +6,7 @@ The quick setup prefers Azure and Windows over the Watson implementation. This i
 
 ![alt text]( https://i.imgur.com/jSKAscx.gif)  
 ## Editor Window
-In the menu there is an option to open the editor window. The editor window allows for [custom visemes](https://github.com/Om8/VolumeAIUnityAvatar/wiki/Creating-Visemes) and [local responses](https://github.com/Om8/VolumeAIUnityAvatar/wiki/Local-Responses-(Azure)). 
+In the menu there is an option to open the editor window. The editor window allows for [custom visemes](https://github.com/Om8/VolumeAIUnityPortfolio/wiki/Creating-Visemes) and [local responses](https://github.com/Om8/VolumeAIUnityPortfolio/wiki/Local-Responses-(Azure)). 
 Visemes can be edited in the adjustments tab.  
  
 ![alt text]( https://i.imgur.com/JWPuNYL.png)  
