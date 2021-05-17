@@ -1,6 +1,6 @@
 # Local Responses
 Local responses allow for a quick response, at the moment it is attached to a system that only plays one if a what, where, why, when, how or who question is asked.
-To create local responses you need to open the [editor window](https://github.com/Om8/VolumeAIUnityAvatar/wiki/Custom-Editor) and open the **Local Response tab**
+To create local responses you need to open the [editor window](https://github.com/Om8/VolumeAIUnityPortfolio/wiki/Custom-Editor) and open the **Local Response tab**
   
 ![alt text]( https://i.imgur.com/YlvSocB.png)  
 Once there, to generate voice all you need to do is input anything you want it to say, and a file name and press **Save**. This will then generate a audio file in the **Local Audio** folder.   
