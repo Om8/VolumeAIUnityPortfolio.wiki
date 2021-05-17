@@ -13,7 +13,7 @@ The default scene for demonstration is the environment scene (probably going to 
 ![alt text]( https://i.imgur.com/6lwFpij.gif)
 * In each of the components (Watson and Azure TTS), you will need to fill out the API keys.    
 ![alt text]( https://i.imgur.com/HQr6OJp.gif)  
-* [Create/adjust avatar visemes (mouth shapes).]( https://github.com/Om8/VolumeAIUnityAvatar/wiki/Creating-Visemes)   
+* [Create/adjust avatar visemes (mouth shapes).](https://github.com/Om8/VolumeAIUnityPortfolio/wiki/Creating-Visemes)   
 ![alt text]( https://i.imgur.com/Z55Uuz8.gif)  
 * Adjusting the lerping values changes the speed of the mouth and face of the avatar.  
 ![alt text]( https://i.imgur.com/OFoxCKs.gif)  
